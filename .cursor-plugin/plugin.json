@@ -1,0 +1,15 @@
+{
+  "name": "sato-player",
+  "displayName": "Sato Player",
+  "version": "1.0.0",
+  "description": "Manage your Sato Player videos, players, embed codes and plan usage from Cursor.",
+  "author": {
+    "name": "Sato Player",
+    "url": "https://satoplayer.com"
+  },
+  "homepage": "https://satoplayer.com",
+  "repository": "https://github.com/rhengg/sato-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["video", "video-player", "embed", "video-hosting", "streaming", "mcp"],
+  "logo": "assets/logo.svg"
+}

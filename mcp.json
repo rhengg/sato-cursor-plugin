@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "sato": {
+      "url": "https://api.satoplayer.com/mcp"
+    }
+  }
+}

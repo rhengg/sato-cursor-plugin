@@ -1,0 +1,11 @@
+---
+description: Use the Sato Player MCP tools and skills when the user talks about their Sato videos, players, embeds or plan usage
+alwaysApply: false
+---
+
+sato-player:
+
+- When the user mentions Sato, Sato Player, or their hosted videos, players, embed codes, captions or bandwidth, use the `sato` MCP tools rather than guessing or writing code against the API by hand.
+- Follow the matching skill: `browse-library`, `publish-video`, `embed-player`, `player-styling`, `player-sources`, `player-version`, `captions`, `usage-report`, `troubleshoot-player`, `library-cleanup`, `delete-video` or `delete-player`.
+- Look items up by name with `list_videos` or `list_players` and never guess between several matches.
+- Deleting videos or players is permanent and breaks live embeds. Always show what will be affected and get explicit confirmation first.
